@@ -1,0 +1,276 @@
+{
+  "acima": [
+    {
+      "codigo": "2803302",
+      "municipio": "Japaratuba - SE",
+      "populacao": 19067,
+      "remuneracao_observada": 137.924,
+      "referencia_geometrica": 38.258737761097,
+      "desvio_percentual": 260.503268197852,
+      "referencia_loo": 38.240405022733,
+      "desvio_loo_percentual": 260.676096181531,
+      "Cook": 0.003887214028552
+    },
+    {
+      "codigo": "2409506",
+      "municipio": "Pedra Grande - RN",
+      "populacao": 3163,
+      "remuneracao_observada": 40.217,
+      "referencia_geometrica": 13.758829000156,
+      "desvio_percentual": 192.299584503484,
+      "referencia_loo": 13.747119063589,
+      "desvio_loo_percentual": 192.54856827798,
+      "Cook": 0.005778555865427
+    },
+    {
+      "codigo": "5215504",
+      "municipio": "Ouvidor - GO",
+      "populacao": 6895,
+      "remuneracao_observada": 125.495,
+      "referencia_geometrica": 43.233420332607,
+      "desvio_percentual": 190.273124435981,
+      "referencia_loo": 43.2047251125,
+      "desvio_loo_percentual": 190.465914719341,
+      "Cook": 0.004476054595034
+    },
+    {
+      "codigo": "2929206",
+      "municipio": "São Francisco do Conde - BA",
+      "populacao": 40664,
+      "remuneracao_observada": 539.877,
+      "referencia_geometrica": 192.722528901429,
+      "desvio_percentual": 180.131753706972,
+      "referencia_loo": 192.349466267261,
+      "desvio_loo_percentual": 180.675070472961,
+      "Cook": 0.01264260321875
+    },
+    {
+      "codigo": "2110302",
+      "municipio": "Santo Antônio dos Lopes - MA",
+      "populacao": 14516,
+      "remuneracao_observada": 96.549,
+      "referencia_geometrica": 36.406194616348,
+      "desvio_percentual": 165.199373396322,
+      "referencia_loo": 36.398609615218,
+      "desvio_loo_percentual": 165.254637527786,
+      "Cook": 0.001285100571906
+    },
+    {
+      "codigo": "5005202",
+      "municipio": "Ladário - MS",
+      "populacao": 24040,
+      "remuneracao_observada": 237.455,
+      "referencia_geometrica": 94.940155704239,
+      "desvio_percentual": 150.110185978342,
+      "referencia_loo": 94.822348597398,
+      "desvio_loo_percentual": 150.42092240111,
+      "Cook": 0.007206034654534
+    },
+    {
+      "codigo": "5221809",
+      "municipio": "Urutaí - GO",
+      "populacao": 3056,
+      "remuneracao_observada": 46.018,
+      "referencia_geometrica": 18.807964446736,
+      "desvio_percentual": 144.672942307614,
+      "referencia_loo": 18.79181080082,
+      "desvio_loo_percentual": 144.88326584255,
+      "Cook": 0.004865307169081
+    },
+    {
+      "codigo": "3302403",
+      "municipio": "Macaé - RJ",
+      "populacao": 266136,
+      "remuneracao_observada": 9475.977000000001,
+      "referencia_geometrica": 3899.44684525866,
+      "desvio_percentual": 143.008236194368,
+      "referencia_loo": 3891.366132613152,
+      "desvio_loo_percentual": 143.512860961162,
+      "Cook": 0.01167245291539
+    },
+    {
+      "codigo": "3516853",
+      "municipio": "Gavião Peixoto - SP",
+      "populacao": 4841,
+      "remuneracao_observada": 280.439,
+      "referencia_geometrica": 117.130781128987,
+      "desvio_percentual": 139.423828046682,
+      "referencia_loo": 116.771314410672,
+      "desvio_loo_percentual": 140.160866061442,
+      "Cook": 0.01702562707943
+    },
+    {
+      "codigo": "3135407",
+      "municipio": "Jeceaba - MG",
+      "populacao": 4795,
+      "remuneracao_observada": 270.206,
+      "referencia_geometrica": 118.68572818161,
+      "desvio_percentual": 127.665115376415,
+      "referencia_loo": 118.334254172407,
+      "desvio_loo_percentual": 128.34132169906,
+      "Cook": 0.01548178669488
+    }
+  ],
+  "abaixo": [
+    {
+      "codigo": "2907558",
+      "municipio": "Caturama - BA",
+      "populacao": 9303,
+      "remuneracao_observada": 13.949,
+      "referencia_geometrica": 31.973309902805,
+      "desvio_percentual": -56.372987212136,
+      "referencia_loo": 31.995711403573,
+      "desvio_loo_percentual": -56.403532260757,
+      "Cook": 0.003676142496371
+    },
+    {
+      "codigo": "3171600",
+      "municipio": "Virgem da Lapa - MG",
+      "populacao": 13729,
+      "remuneracao_observada": 20.678,
+      "referencia_geometrica": 42.689495814187,
+      "desvio_percentual": -51.561854724159,
+      "referencia_loo": 42.695116640723,
+      "desvio_loo_percentual": -51.568231622355,
+      "Cook": 0.0006034932083605
+    },
+    {
+      "codigo": "2303907",
+      "municipio": "Chaval - CE",
+      "populacao": 13112,
+      "remuneracao_observada": 21.247,
+      "referencia_geometrica": 41.174504058725,
+      "desvio_percentual": -48.397678403858,
+      "referencia_loo": 41.193092167935,
+      "desvio_loo_percentual": -48.420963608702,
+      "Cook": 0.001889200738123
+    },
+    {
+      "codigo": "3170651",
+      "municipio": "Vargem Grande do Rio Pardo - MG",
+      "populacao": 5045,
+      "remuneracao_observada": 9.869,
+      "referencia_geometrica": 18.998906660766,
+      "desvio_percentual": -48.054905599487,
+      "referencia_loo": 19.002954493639,
+      "desvio_loo_percentual": -48.065970461049,
+      "Cook": 0.0008824583064103
+    },
+    {
+      "codigo": "2310308",
+      "municipio": "Parambu - CE",
+      "populacao": 31391,
+      "remuneracao_observada": 27.916,
+      "referencia_geometrica": 53.232311438878,
+      "desvio_percentual": -47.558166749806,
+      "referencia_loo": 53.249522218431,
+      "desvio_loo_percentual": -47.575116476186,
+      "Cook": 0.001319838664563
+    },
+    {
+      "codigo": "2708501",
+      "municipio": "São Luís do Quitunde - AL",
+      "populacao": 34825,
+      "remuneracao_observada": 129.157,
+      "referencia_geometrica": 237.833137234017,
+      "desvio_percentual": -45.694278979756,
+      "referencia_loo": 238.26762785005,
+      "desvio_loo_percentual": -45.793307649295,
+      "Cook": 0.007066394348843
+    },
+    {
+      "codigo": "2705101",
+      "municipio": "Matriz de Camaragibe - AL",
+      "populacao": 24627,
+      "remuneracao_observada": 65.197,
+      "referencia_geometrica": 120.077935783342,
+      "desvio_percentual": -45.704429731674,
+      "referencia_loo": 120.178800964596,
+      "desvio_loo_percentual": -45.749999603335,
+      "Cook": 0.003246498397308
+    },
+    {
+      "codigo": "2304509",
+      "municipio": "Frecheirinha - CE",
+      "populacao": 14195,
+      "remuneracao_observada": 69.896,
+      "referencia_geometrica": 128.079020731378,
+      "desvio_percentual": -45.427440340449,
+      "referencia_loo": 128.19774019662,
+      "desvio_loo_percentual": -45.477978088538,
+      "Cook": 0.003553004275938
+    },
+    {
+      "codigo": "2708303",
+      "municipio": "São José da Laje - AL",
+      "populacao": 24064,
+      "remuneracao_observada": 112.009,
+      "referencia_geometrica": 200.071570138271,
+      "desvio_percentual": -44.015534079835,
+      "referencia_loo": 200.509140434594,
+      "desvio_loo_percentual": -44.137708756206,
+      "Cook": 0.008042583773735
+    },
+    {
+      "codigo": "3527405",
+      "municipio": "Lucélia - SP",
+      "populacao": 22022,
+      "remuneracao_observada": 190.457,
+      "referencia_geometrica": 334.35482781666,
+      "desvio_percentual": -43.037460758774,
+      "referencia_loo": 334.603366943332,
+      "desvio_loo_percentual": -43.079771808675,
+      "Cook": 0.002647341558521
+    }
+  ],
+  "por_faixa": [
+    {
+      "faixa": "Menos de 10 mil",
+      "observacoes": 2451,
+      "mediana_desvio_pct": -0.3727660349687,
+      "mediana_desvio_loo_pct": -0.3731092478083,
+      "mediana_abs_desvio_loo_pct": 12.479789123114,
+      "proporcao_acima": 49.122807017544
+    },
+    {
+      "faixa": "10 mil a menos de 50 mil",
+      "observacoes": 2439,
+      "mediana_desvio_pct": -2.273847077765,
+      "mediana_desvio_loo_pct": -2.275308339654,
+      "mediana_abs_desvio_loo_pct": 11.824179497669,
+      "proporcao_acima": 44.362443624436
+    },
+    {
+      "faixa": "50 mil a menos de 100 mil",
+      "observacoes": 354,
+      "mediana_desvio_pct": -2.494405615949,
+      "mediana_desvio_loo_pct": -2.496160447724,
+      "mediana_abs_desvio_loo_pct": 12.436111517313,
+      "proporcao_acima": 43.502824858757
+    },
+    {
+      "faixa": "100 mil a menos de 500 mil",
+      "observacoes": 277,
+      "mediana_desvio_pct": 2.361215480076,
+      "mediana_desvio_loo_pct": 2.365886192262,
+      "mediana_abs_desvio_loo_pct": 12.63429833771,
+      "proporcao_acima": 55.595667870036
+    },
+    {
+      "faixa": "500 mil ou mais",
+      "observacoes": 49,
+      "mediana_desvio_pct": 20.421559180522,
+      "mediana_desvio_loo_pct": 20.476089397159,
+      "mediana_abs_desvio_loo_pct": 20.476089397159,
+      "proporcao_acima": 81.632653061224
+    }
+  ],
+  "validacao_loo": [
+    {
+      "mae_log_loo": 0.1527807019773,
+      "rmse_log_loo": 0.1989555231619
+    }
+  ],
+  "n_acima": 2634,
+  "n_abaixo": 2936
+}

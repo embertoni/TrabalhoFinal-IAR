@@ -1,0 +1,16 @@
+{
+  "notebook": "analise_final_IAR.ipynb",
+  "sha256": "e990a112ed6ce4aef0a6cca75812caa32892aa77dcdd8327433a777d1aea92f3",
+  "municipios": 5570,
+  "explicativas": [
+    "x1",
+    "x2",
+    "x3"
+  ],
+  "x3": "ln(população residente)",
+  "subconjuntos": 7,
+  "celulas_codigo": 16,
+  "erros": 0,
+  "figuras": 14,
+  "projeto_independente": true
+}
