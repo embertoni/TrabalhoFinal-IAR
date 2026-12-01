@@ -1,6 +1,6 @@
 {
   "notebook": "analise_final_IAR.ipynb",
-  "sha256": "e990a112ed6ce4aef0a6cca75812caa32892aa77dcdd8327433a777d1aea92f3",
+  "sha256": "8919befd589ec20c62930614856ca838656dfeb8d061a46120e587e2842af77b",
   "municipios": 5570,
   "explicativas": [
     "x1",
@@ -12,5 +12,6 @@
   "celulas_codigo": 16,
   "erros": 0,
   "figuras": 14,
-  "projeto_independente": true
+  "projeto_independente": true,
+  "avisos_legendas_desconhecidas": 0
 }
